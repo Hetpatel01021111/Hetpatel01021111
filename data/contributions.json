@@ -1,11 +1,11 @@
 {
   "username": "Hetpatel01021111",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-13"
+    "start": "2025-12-14",
+    "end": "2026-12-15"
   },
-  "total_contributions": 1148,
-  "active_days": 141,
+  "total_contributions": 1145,
+  "active_days": 140,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -23,7 +23,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 5
+      "total": 2
     },
     {
       "month": "2026-01",
@@ -75,41 +75,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1932,6 +1897,16 @@
     },
     {
       "date": "2026-12-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
